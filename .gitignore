@@ -1,0 +1,10 @@
+reply_state.json
+leads.csv
+contacted_numbers.txt
+outreach.log
+*.log
+*.tmp
+__pycache__/
+node_modules/
+.env
+config.yaml

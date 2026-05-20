@@ -1,0 +1,37 @@
+# WhatsApp Lead Automation — Business Configuration
+# ⚠ Edit this file after copying to config.yaml and fill in your values
+
+# Business Configuration
+business:
+  name: "{{BUSINESS_NAME}}"
+  price: "₹4,000"
+  sample_sites:
+    - "{{SAMPLE_LINK_1}}"
+    - "{{SAMPLE_LINK_2}}"
+  services: "gallery, services, about page, contact form, WhatsApp button, Google Map"
+
+# Google Gemini
+gemini:
+  api_key: "{{GEMINI_API_KEY}}"
+  model: "gemini-2.5-flash-lite"
+
+# Telegram Alerts
+telegram:
+  bot_token: "{{TELEGRAM_BOT_TOKEN}}"
+  chat_id: "{{TELEGRAM_CHAT_ID}}"
+
+# Outreach Settings
+outreach:
+  daily_limit: 3
+  gap_seconds: 300
+  followup_max: 4
+  followup_sequence_days: [2, 4, 7, 9]
+
+# Scraper
+scraper:
+  min_cold_leads: 40
+  max_results: 20
+  areas:
+    - "Hayathnagar"
+    - "Vanasthalipuram"
+    - "LB Nagar"

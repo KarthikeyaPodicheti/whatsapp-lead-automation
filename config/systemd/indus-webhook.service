@@ -1,0 +1,15 @@
+[Unit]
+Description=WhatsApp Webhook Receiver
+After=whatsapp-bridge.service
+Requires=whatsapp-bridge.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/whatsapp-lead-automation/src/webhook_receiver.py
+WorkingDirectory=/opt/whatsapp-lead-automation
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target
